@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="display">
+            <div class="expression"></div>
+            <div class="result">0</div>
+        </div>
+        <div class="buttons">
+            <!-- Scientific Buttons -->
+            <div class="scientific-buttons">
+                <button class="function" onclick="calculateFunction('sin')">sin</button>
+                <button class="function" onclick="calculateFunction('cos')">cos</button>
+                <button class="function" onclick="calculateFunction('tan')">tan</button>
+                <button class="function" onclick="calculateFunction('log')">log</button>
+                <button class="function" onclick="calculateFunction('ln')">ln</button>
+
+                <button class="function" onclick="calculateFunction('asin')">sin⁻¹</button>
+                <button class="function" onclick="calculateFunction('acos')">cos⁻¹</button>
+                <button class="function" onclick="calculateFunction('atan')">tan⁻¹</button>
+                <button class="function" onclick="calculateFunction('log10')">log₁₀</button>
+                <button class="function" onclick="calculateFunction('exp')">eˣ</button>
+
+                <button class="function" onclick="calculateFunction('sinh')">sinh</button>
+                <button class="function" onclick="calculateFunction('cosh')">cosh</button>
+                <button class="function" onclick="calculateFunction('tanh')">tanh</button>
+                <button class="function" onclick="calculateFunction('pow')">x^y</button>
+                <button class="function" onclick="calculateFunction('mod')">mod</button>
+
+                <button class="memory" onclick="memoryClear()">MC</button>
+                <button class="memory" onclick="memoryRecall()">MR</button>
+                <button class="memory" onclick="memoryAdd()">M+</button>
+                <button class="memory" onclick="memorySubtract()">M-</button>
+                <button class="memory" onclick="memoryStore()">MS</button>
+            </div>
+
+            <!-- Basic Buttons -->
+            <div class="basic-buttons">
+                <button class="clear" onclick="clearAll()">AC</button>
+                <button class="clear" onclick="clearEntry()">CE</button>
+                <button class="function" onclick="calculateFunction('sqrt')">√</button>
+                <button class="operator" onclick="appendOperator('/')">÷</button>
+
+                <button onclick="appendNumber('7')">7</button>
+                <button onclick="appendNumber('8')">8</button>
+                <button onclick="appendNumber('9')">9</button>
+                <button class="operator" onclick="appendOperator('*')">×</button>
+
+                <button onclick="appendNumber('4')">4</button>
+                <button onclick="appendNumber('5')">5</button>
+                <button onclick="appendNumber('6')">6</button>
+                <button class="operator" onclick="appendOperator('-')">-</button>
+
+                <button onclick="appendNumber('1')">1</button>
+                <button onclick="appendNumber('2')">2</button>
+                <button onclick="appendNumber('3')">3</button>
+                <button class="operator" onclick="appendOperator('+')">+</button>
+
+                <button onclick="appendNumber('0')">0</button>
+                <button onclick="appendDecimal()">.</button>
+                <button class="equals" onclick="calculate()">=</button>
+                <button class="clear" onclick="backspace()">&larr;</button>
+            </div>
+
+            <!-- Programmer Buttons -->
+            <div class="programmer-buttons">
+                <button class="function" onclick="convertToBase(2)">BIN</button>
+                <button class="function" onclick="convertToBase(8)">OCT</button>
+                <button class="function" onclick="convertToBase(10)">DEC</button>
+                <button class="function" onclick="convertToBase(16)">HEX</button>
+
+                <button onclick="appendNumber('A')">A</button>
+                <button onclick="appendNumber('B')">B</button>
+                <button onclick="appendNumber('C')">C</button>
+                <button class="clear" onclick="backspace()">&larr;</button>
+
+                <button onclick="appendNumber('D')">D</button>
+                <button onclick="appendNumber('E')">E</button>
+                <button onclick="appendNumber('F')">F</button>
+                <button class="operator" onclick="appendOperator('/')">/</button>
+
+                <button onclick="appendNumber('7')">7</button>
+                <button onclick="appendNumber('8')">8</button>
+                <button onclick="appendNumber('9')">9</button>
+                <button class="operator" onclick="appendOperator('*')">×</button>
+
+                <button onclick="appendNumber('4')">4</button>
+                <button onclick="appendNumber('5')">5</button>
+                <button onclick="appendNumber('6')">6</button>
+                <button class="operator" onclick="appendOperator('-')">-</button>
+
+                <button onclick="appendNumber('1')">1</button>
+                <button onclick="appendNumber('2')">2</button>
+                <button onclick="appendNumber('3')">3</button>
+                <button class="operator" onclick="appendOperator('+')">+</button>
+
+                <button onclick="appendNumber('0')">0</button>
+                <button class="clear" onclick="clearAll()">AC</button>
+                <button class="clear" onclick="clearEntry()">CE</button>
+                <button class="equals" onclick="calculate()">=</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="history-panel">
+        <h3 style="color: white; margin-bottom: 10px;">History</h3>
+        <div class="history-list"></div>
+    </div>
+    <div class="side-buttons">
+        <button class="mode-toggle" onclick="toggleMode()">Scientific Mode</button>
+        <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+    </div>
+    <div class="shortcuts-panel">
+        Enter = Calculate | Esc = Clear | ← = Backspace
+    </div>
+    <script src="calculator.js"></script>
+</body>
+</html>
